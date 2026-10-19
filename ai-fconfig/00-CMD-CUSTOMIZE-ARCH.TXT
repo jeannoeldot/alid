@@ -1004,13 +1004,16 @@ MAKEFLAGS="-j9" Ultra 7 265KF : 8+1  (8 + 12)
 PACKAGER="Name <name@fai.com>"
 
 makepkg.conf
-makepkg.conf.floop
 makepkg.conf.fast
-makepkg.conf.fast.conky
-makepkg.conf.fast.original
+makepkg.conf.floop
 makepkg.conf.generic
 makepkg.conf.native
-
+makepkg.conf.original
+makepkg.conf.fast.conky
+makepkg.conf.fast.original
+makepkg.conf.floop.original.lto
+makepkg.conf.generic.original
+makepkg.conf.native.original.j8
 
 
 8-2-1) COPIER PKG DE /0-DataLinux/00-repolocal/ DANS /00-repolocal/
@@ -1032,6 +1035,8 @@ embree-jnd-*-x86_64.pkg.tar.zst,\
 grub-theme-dark-gray-*-any.pkg.tar.zst,\
 jndqaligne5-qt6-*-x86_64.pkg.tar.zst,\
 jndqrami-qt6-*-x86_64.pkg.tar.zst,\
+joltphysics-jnd-*-x86_64.pkg.tar.zst,\
+ktx-software-jnd-*-x86_64.pkg.tar.zst,\
 manifold-jnd-*-x86_64.pkg.tar.zst,\
 meshoptimizer-jnd-*-x86_64.pkg.tar.zst,\
 mkpkg-tmpfs-*-any.pkg.tar.zst,\
@@ -1040,6 +1045,7 @@ openimageio-jnd-*-x86_64.pkg.tar.zst,\
 openpgl-jnd-*-x86_64.pkg.tar.zst,\
 openshadinglanguage-jnd-*-x86_64.pkg.tar.zst,\
 opensubdiv-jnd-*-x86_64.pkg.tar.zst,\
+opentimelineio-git-jnd-*-x86_64.pkg.tar.zst,\
 openusd-jnd-*-x86_64.pkg.tar.zst,\
 openvdb-jnd-*-x86_64.pkg.tar.zst,\
 thorvg-jnd-*-x86_64.pkg.tar.zst,\
@@ -1071,6 +1077,8 @@ $ cd && maj-repolocal
 alembic-jnd-*-x86_64.pkg.tar.zst
 ceres-solver-jnd-*-x86_64.pkg.tar.zst
 embree-jnd-*-x86_64.pkg.tar.zst
+joltphysics-jnd-*-x86_64.pkg.tar.zst
+ktx-software-jnd-*-x86_64.pkg.tar.zst
 manifold-jnd-*-x86_64.pkg.tar.zst
 meshoptimizer-jnd-*-x86_64.pkg.tar.zst
 openimagedenoise-jnd-*-x86_64.pkg.tar.zst
@@ -1078,6 +1086,7 @@ openimageio-jnd-*-x86_64.pkg.tar.zst
 openpgl-jnd-*-x86_64.pkg.tar.zst
 openshadinglanguage-jnd-*-x86_64.pkg.tar.zst
 opensubdiv-jnd-*-x86_64.pkg.tar.zst
+opentimelineio-git-jnd-*-x86_64.pkg.tar.zst
 openvdb-jnd-*-x86_64.pkg.tar.zst
 openusd-jnd-*-x86_64.pkg.tar.zst
 thorvg-jnd-*-x86_64.pkg.tar.zst
@@ -1131,6 +1140,8 @@ INSTALLATION DE BLENDER
 !!! alembic-jnd
 !!! ceres-solver-jnd
 !!! embree-jnd
+!!! joltphysics-jnd
+!!! ktx-software-jnd
 !!! manifold-jnd
 !!! meshoptimizer-jnd
 !!! openimagedenoise-jnd
@@ -1138,6 +1149,7 @@ INSTALLATION DE BLENDER
 !!! openpgl-jnd
 !!! openshadinglanguage-jnd
 !!! opensubdiv-jnd
+!!! opentimelineio-git-jnd
 !!! openusd-jnd
 !!! openvdb-jnd
 !!! thorvg-jnd
@@ -1269,49 +1281,82 @@ Affichage -> Panneau latéral -> X Marque-pages
 
 Édition -> Paramètres
 ----------------------
-Général
--------
-Onglets
- v Ouvrir un nouvel onglet au lieu d’une nouvelle fenêtre
- v Lors de l’ouverture d’un lien dans un nouvel onglet, basculer vers celui-ci immédiatement
+Compte et synchronisation
+-------------------------
+-
+
+Accueil et démarrage
+--------------------
+  Page d’accueil
+    Page d’accueil de Firefox (par défaut)
+
+  Page d’accueil de Firefox
+    V Recherche
+    O Météo
+    V Raccourcis : 1 ligne
+    O Articles
+    O Raccourcis sponsorisés
+
+Recherche
+---------
+-
+
+Vie privée et sécurité
+----------------------
+-
+
+Mots de passe et remplissage automatique
+----------------------------------------
+  Mots de passe
+    V Proposer d’enregistrer les mots de passe
+
+  Moyens de paiement
+    O Enregistrer et renseigner automatiquement les informations de paiement
+
+Apparence
+---------
+-
 
 Téléchargements
- v Toujours demander où enregistrer les fichiers
- 
-Navigation
- v Utiliser le défilement automatique
- v Utiliser le défilement doux
+---------------
+  Enregistrer les fichiers dans le dossier
+    99-dwl-temp⁩
+    V Demander où sauvegarder les fichiers avant de les télécharger
 
-Accueil
+Onglets et navigation
+---------------------
+  Onglets
+    V Ouvrir les liens dans des onglets au lieu de nouvelles fenêtres
+    V Lors de l’ouverture de liens ou de médias dans un nouvel onglet, basculer vers celui-ci immédiatement
+
+  Navigation dans les pages
+    V Raccourci : cliquer sur le lien pendant 1 seconde (appui long) ?????
+
+Accessibilité
+-------------
+  Navigation et défilement au clavier
+    V Utiliser le défilement automatique
+
+  Style des animations et des liens
+    V Utiliser le défilement doux
+
+Langues
 -------
-Accueil
- v Page d’accueil de Firefox
+  Traductions
+    V Proposer une traduction complète de la page ?????
 
- O Recherche Web
- v Raccourcis
- O Articles recommandés
- O Raccourcis sponsorisés
+Contrôles de l’IA
+-----------------
+-
 
-Vie Privée et securité
-----------------------
-/!\/!\/!\/!\/!\/!\
-A VOIR !!!
-Mots de passe
-  O Proposer d’enregistrer les mots de passe
-
-Moyens de paiement
-  O Enregistrer et renseigner automatiquement les informations de paiement
+Autorisations et données
+------------------------
+  Permissions
+    Lecture automatique : Paramètres...
+      -> Bloquer l'audio et la vidéo
+          Enregitrer les modifications
 
 
-Bloquer Lecture AUTO vidéo
-==========================
-Édition -> Paramètres
-----------------------
-Vie Privée et securité
-----------------------
-Permissions : Lecture automatique : Paramètres...
- -> Bloquer l'audio et la vidéo
-    Enregitrer les modifications
 
 about:config
 ------------
@@ -1366,21 +1411,8 @@ Onglet Extensions
 En BAS : Découvrez davantage de modules
 En HAUT - A DROITE : Find add-ons : uBlock Origin
 
-==> uBlock Origin par Raymond Hill. Version 1.70.0
+==> uBlock Origin par Raymond Hill. Version 1.71.0
 
-
- 11-5) VOIR OUVERTURE NOUVEL ONGLET
- ==================================
-SUPPRIMER Icones dans Sites les plus visités
-
-CLIC SUR ROUE DENTÉE
- Raccourcis                 OUI
-
- Raccourcis sponsorisé      NON
-
- Recommandé stories         NON
-
- Activité récente           OUI
 
  11-9) INSTALLATION DE "Bookmarks clean up" DANS FIREFOX
  ============================================================================
@@ -1652,6 +1684,8 @@ INSTALLATION DE BLENDER
 !!! alembic-jnd
 !!! ceres-solver-jnd
 !!! embree-jnd
+!!! joltphysics-jnd
+!!! ktx-software-jnd
 !!! manifold-jnd
 !!! meshoptimizer-jnd
 !!! openimagedenoise-jnd
@@ -1659,6 +1693,7 @@ INSTALLATION DE BLENDER
 !!! openpgl-jnd
 !!! openshadinglanguage-jnd
 !!! opensubdiv-jnd
+!!! opentimelineio-git-jnd
 !!! openusd-jnd
 !!! openvdb-jnd
 !!! thorvg-jnd
@@ -1803,6 +1838,64 @@ OU
 ====================================================================================================
 ANCIEN
 ==========================================================
+Édition -> Paramètres
+----------------------
+Général
+-------
+Onglets
+ v Ouvrir un nouvel onglet au lieu d’une nouvelle fenêtre
+ v Lors de l’ouverture d’un lien dans un nouvel onglet, basculer vers celui-ci immédiatement
+
+Téléchargements
+ v Toujours demander où enregistrer les fichiers
+
+Navigation
+ v Utiliser le défilement automatique
+ v Utiliser le défilement doux
+
+Accueil
+-------
+Accueil
+ v Page d’accueil de Firefox
+
+ O Recherche Web
+ v Raccourcis
+ O Articles recommandés
+ O Raccourcis sponsorisés
+
+Vie Privée et securité
+----------------------
+/!\/!\/!\/!\/!\/!\
+A VOIR !!!
+Mots de passe
+  O Proposer d’enregistrer les mots de passe
+
+Moyens de paiement
+  O Enregistrer et renseigner automatiquement les informations de paiement
+
+
+Bloquer Lecture AUTO vidéo
+==========================
+Édition -> Paramètres
+----------------------
+Vie Privée et securité
+----------------------
+Permissions : Lecture automatique : Paramètres...
+ -> Bloquer l'audio et la vidéo
+    Enregitrer les modifications
+ 11-5) VOIR OUVERTURE NOUVEL ONGLET
+ ==================================
+SUPPRIMER Icones dans Sites les plus visités
+
+CLIC SUR ROUE DENTÉE
+ Raccourcis                 OUI
+
+ Raccourcis sponsorisé      NON
+
+ Recommandé stories         NON
+
+ Activité récente           OUI
+
 
  1-2) DATALINUX EXISTE MAIS EST VIERGE OU DATALINUX N'EXISTE PAS
  ===============================================================
