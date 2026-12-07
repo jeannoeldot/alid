@@ -549,6 +549,8 @@
 # AU 10/12/2025 : SUPPRIMÉ : Problème avec YOUTUBE
 #                    printf '%s\n' "${BGreen}Installation de ${BYellow}firefox-adblock-plus${BGreen}...${Reset}"
 #                    package_install "firefox-adblock-plus"
+                    printf '%s\n' "${BGreen}Installation de ${BYellow}firefox-extension-plasma-integration${BGreen}...${Reset}"
+                    package_install "firefox-extension-plasma-integration"
                     ;;
                 "transmission")
                     printf '%s\n' "${BGreen}Installation de ${BYellow}transmission-qt${BGreen}...${Reset}"
