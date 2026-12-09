@@ -24,4 +24,11 @@ alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 #
 alias maj='LC_ALL=C pacman -Syu'
-alias pacsc='LC_ALL=C pacman -Sc'
+# OLD
+#alias pacsc='LC_ALL=C pacman -Sc'
+# NEW FUNCTIONS
+pacsc() {
+        LC_ALL=C pacman -Sc
+        rm -r /var/cache/pacman/pkg/download-*/
+        #/usr/bin/find /var/cache/pacman/pkg/ -mindepth 1 -maxdepth 1 -type d -name 'download-*' -empty -print -delete
+}
